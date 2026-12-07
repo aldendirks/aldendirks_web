@@ -1,0 +1,18 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Image saved</title>
+  <link rel="stylesheet" href="{% static 'admin/css/base.css' %}">
+</head>
+<body>
+  {% if messages %}
+    <div id="content">
+      {% for message in messages %}<p>{{ message }}</p>{% endfor %}
+      <button id="blog-popup-continue" type="button">Continue</button>
+    </div>
+  {% endif %}
+  <script id="blog-popup-response" src="{% static 'js/blog-popup.js' %}" data-response="{{ popup_response_data }}"></script>
+</body>
+</html>

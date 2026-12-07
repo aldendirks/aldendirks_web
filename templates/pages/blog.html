@@ -1,0 +1,39 @@
+{% extends "blog/base.html" %}
+{% load blog_tags %}
+{% block blog_sidebar_bottom %}
+<form method="get" class="blog-page-size">
+  <label for="per-page">Posts per page</label>
+  <select id="per-page" name="per_page">
+    {% for size in page_sizes %}<option value="{{ size }}" {% if per_page == size|stringformat:"s" %}selected{% endif %}>{{ size }}</option>{% endfor %}
+  </select>
+  <label for="post-order">Post order</label>
+  <select id="post-order" name="order">
+    <option value="newest" {% if order == "newest" %}selected{% endif %}>Newest first</option>
+    <option value="oldest" {% if order == "oldest" %}selected{% endif %}>Oldest first</option>
+  </select>
+  <button type="submit">Show</button>
+</form>
+{% endblock %}
+{% block blog_content %}
+{% if current_category %}<p class="blog-category-label">Showing category: {{ current_category.name }}</p>{% endif %}
+{% if archive %}<h2>Archive: {{ archive }}</h2>{% endif %}
+{% for post in page %}
+  <article class="blog-post">
+    <h2><a href="{{ post.get_absolute_url }}">{{ post|blog_title }}</a></h2>
+    <p class="blog-meta">Created {{ post.created_at|date:"M j, Y" }} · Updated {{ post.updated_at|date:"M j, Y" }} · <a href="{{ post.get_absolute_url }}#comments">{{ post.comment_count }} comment{{ post.comment_count|pluralize }}</a></p>
+    {% blog_content post True %}
+    {% if "[[more]]" in post.content %}<p class="blog-read-more"><a href="{{ post.get_absolute_url }}">Read More</a></p>{% endif %}
+  </article>
+  {% if not forloop.last %}<hr class="blog-post-divider">{% endif %}
+{% empty %}
+  <p>No posts are available yet.</p>
+{% endfor %}
+{% if page.paginator.num_pages > 1 %}
+  <nav class="blog-pagination" aria-label="Blog pages">
+    {% for number in page.paginator.page_range %}
+      {% if number == page.number %}<span aria-current="page">{{ number }}</span>
+      {% else %}<a href="?per_page={{ per_page }}&amp;page={{ number }}{% if order == 'oldest' %}&amp;order=oldest{% endif %}">{{ number }}</a>{% endif %}
+    {% endfor %}
+  </nav>
+{% endif %}
+{% endblock %}

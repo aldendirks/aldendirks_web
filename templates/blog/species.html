@@ -1,0 +1,16 @@
+{% extends "blog/base.html" %}
+{% block blog_content %}
+<h2>Species List</h2>
+<h3>By number</h3>
+<ol class="blog-species-list">
+  {% for post in numbered_species %}
+    <li value="{{ post.species_number }}"><a href="{{ post.get_absolute_url }}"><em>{{ post.species_name }}</em></a>{% if post.common_name %} ({{ post.common_name }}){% endif %}{% if post.edibility %} — {{ post.edibility }}{% endif %}</li>
+  {% empty %}<li>No species have been added yet.</li>{% endfor %}
+</ol>
+<h3>Alphabetical</h3>
+<ul class="blog-species-list">
+  {% for post in alphabetical_species %}
+    <li><a href="{{ post.get_absolute_url }}"><em>{{ post.species_name }}</em></a> (#{{ post.species_number }}){% if post.common_name %} — {{ post.common_name }}{% endif %}{% if post.edibility %} — {{ post.edibility }}{% endif %}</li>
+  {% empty %}<li>No species have been added yet.</li>{% endfor %}
+</ul>
+{% endblock %}

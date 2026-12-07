@@ -1,0 +1,20 @@
+{% load blog_tags %}
+{% if block.layout == "text" %}
+  <div class="blog-body">{{ block.body|blog_body }}</div>
+{% else %}
+  {% with images=block.ordered_images %}
+  <figure class="page-figure">
+    <div class="blog-images{% if block.layout == 'featured' %} blog-images-featured{% endif %}" data-image-count="{{ images|length }}">
+      {% for image in images %}
+        <figure class="blog-image">
+        <a class="blog-image-view" href="{{ image.image.url }}" aria-label="View image {{ forloop.counter }} of {{ images|length }}{% if image.alt_text %}: {{ image.alt_text }}{% endif %}">
+          <img src="{{ image.image.url }}" alt="{{ image.alt_text }}" loading="lazy">
+        </a>
+        {% if image.caption %}<figcaption class="blog-image-caption"{% if images|length > 2 %} hidden{% endif %}>{{ image.caption|blog_caption:image.caption_is_html }}</figcaption>{% endif %}
+        </figure>
+      {% endfor %}
+    </div>
+    {% if block.caption %}<figcaption>{{ block.caption|blog_caption:block.caption_is_html }}</figcaption>{% endif %}
+  </figure>
+  {% endwith %}
+{% endif %}

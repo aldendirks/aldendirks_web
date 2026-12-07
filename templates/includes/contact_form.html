@@ -1,0 +1,14 @@
+{% if messages %}
+  {% for message in messages %}<p class="form-notice" role="status">{{ message }}</p>{% endfor %}
+{% endif %}
+<form action="{% url 'home' %}#contact" method="post" class="contact-form">
+  {% csrf_token %}
+  {% if contact_form.errors %}<p class="form-errors" role="alert">Please correct the errors below.</p>{% endif %}
+  <div class="name-fields">
+    <div><label for="{{ contact_form.first_name.id_for_label }}">First name *</label>{{ contact_form.first_name }}{{ contact_form.first_name.errors }}</div>
+    <div><label for="{{ contact_form.last_name.id_for_label }}">Last name *</label>{{ contact_form.last_name }}{{ contact_form.last_name.errors }}</div>
+  </div>
+  <div><label for="{{ contact_form.email.id_for_label }}">Email *</label>{{ contact_form.email }}{{ contact_form.email.errors }}</div>
+  <div class="contact-comment"><label for="{{ contact_form.comment.id_for_label }}">Comment *</label>{{ contact_form.comment }}{{ contact_form.comment.errors }}</div>
+  <button type="submit">Submit</button>
+</form>

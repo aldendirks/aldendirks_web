@@ -1,0 +1,29 @@
+{% extends "blog/base.html" %}
+{% load blog_tags %}
+{% block blog_content %}
+<article class="blog-post">
+  <h2>{{ post|blog_title }}</h2>
+  <p class="blog-meta">Created {{ post.created_at|date:"M j, Y" }} · Updated {{ post.updated_at|date:"M j, Y" }} · <a href="#comments">{{ post.comment_count }} comment{{ post.comment_count|pluralize }}</a></p>
+  {% blog_content post %}
+</article>
+<section id="comments" class="blog-comments">
+  <h2>Comments</h2>
+  {% for comment in comments %}
+    <article>
+      <p><strong>{{ comment.name }}</strong> · {{ comment.created_at|date:"M j, Y" }}</p>
+      <p>{{ comment.body|linebreaksbr }}</p>
+    </article>
+  {% empty %}<p>No comments yet.</p>{% endfor %}
+  <h3>Leave a comment</h3>
+  <p>Comments are posted after approval.</p>
+  {% for message in messages %}<p class="form-notice" role="status">{{ message }}</p>{% endfor %}
+  <form method="post" action="{{ post.get_absolute_url }}#comments" class="contact-form">
+    {% csrf_token %}
+    {{ comment_form.non_field_errors }}
+    {% for field in comment_form %}
+      <div>{{ field.label_tag }}{{ field }}{{ field.errors }}</div>
+    {% endfor %}
+    <button type="submit">Submit</button>
+  </form>
+</section>
+{% endblock %}

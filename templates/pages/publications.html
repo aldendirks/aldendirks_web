@@ -1,0 +1,99 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="banner-wrap">
+  <div class="banner banner-header">
+    <img class="banner-image banner-image-publications" src="/static/images/banner_publications.jpg" alt="" />
+  </div>
+</div>
+
+<h1 class="visually-hidden">Publications</h1>
+
+<section class="publication-section">
+  <div class="container">
+    <div class="page-grid publication-intro">
+      <div>
+        <h2>About Me</h2>
+        <p class="paragraph"> Alden Dirks has been a practicing mycologist for over a decade. Currently a postdoctoral research fellow in the <a href="https://www.paulplanetlab.com/" target="_blank"> Planet Lab</a> at the Children's Hospital of Philadelphia, they investigate antifungal resistance in invasive fungal diseases affecting immunocompromised children. Alden earned their PhD in Ecology and Evolutionary Biology from the University of Michigan in 2024 and an MS in Agroecology from the University of Wisconsin-Madison in 2019. While fascinated by all aspects of fungi, their primary research interests include fungal systematics (especially pertaining to lorchels, crust fungi, and fungal dark matter taxa); fungal mating systems and queer mycology; fungal genomics and secondary metabolites; and medical mycology. Alden is also an avid forager with the lifelong goal of eating 1001 fungal species. As an ambassador to "kindom" <em>Fungi</em>, Alden teaches the public about mycology through forays, workshops, and lectures, exposing students to the lesser-known and under-appreciated organisms that comprise the majority of the <em>Fungi</em>.</p>
+      </div>
+      <aside>
+        {% with cv_url="/static/documents/dirks_CV_july-2026.pdf" %}
+        <iframe class="cv-preview" src="{{ cv_url }}#view=FitH" title="Curriculum vitae PDF preview" loading="lazy"></iframe>
+        <p class="paragraph"> <a href="{{ cv_url }}">Curriculum Vitae</a> (updated July 2026) </p>
+        {% endwith %}
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="publication-section">
+  <div class="container">
+    <h2>
+      Peer-Reviewed Scholarship
+    </h2>
+    <div class="publication-year-section">
+      <h4 class="publication-year">2026</h4>
+      <p class="paragraph"> 17. Van Vooren, N, Martínez-Gil R, Miller AN, Methven AS, <strong>Dirks AC</strong>, Carbone M. 2026. <span class="publication-title">New insights in <em>Paradiscina</em> (<em>Pezizales</em>), with the descriptions of <em>P. californica</em> sp. nov. and <em>P. donadinii</em> comb. nov</span>. <em>Ascomycete.Org</em> 18:35–46. <a href="https://doi.org/10.25664/art-0427" target="_blank">DOI</a> </p>
+      <p class="paragraph"> 16. <strong>Dirks AC, </strong>Vecchi M, Orozco-Quime M, Schwarz E, Calhim S, James TY. 2025. <span class="publication-title">Rediscovery of the tardigrade pathogen <em>Sorochytrium milnesiophthora</em>, a blastoclad boasting the longest-known fungal internal transcribed spacer</span>. <em>Mycologia</em> 118:623–637. <a href="https://www.tandfonline.com/doi/full/10.1080/00275514.2025.2611368">DOI</a> <a href="/static/documents/dirks_et_al_2026_rediscovery_of_the_tardigrade_pathogen_sorochytrium_milnesiophthora_a_blastoclad_boasting_th.pdf">PDF</a> </p>
+    </div>
+    <div class="publication-year-section">
+      <h4 class="publication-year">2025</h4>
+      <p class="paragraph"> 15. <strong>Dirks AC</strong>, Methven AS, Miller AN, Orozco-Quime M, Maurice S, Bonito G, Wyk J, Ahrendt S, Kuo A, Andreopoulos W, Riley R, Lipzen A, Chovatia M, Savage E, Barry K, Grigoriev I, Bradshaw A, Martin F, Arnold A, James TY. 2025. <span class="publication-title">Phylogenomic insights into the taxonomy, ecology, and mating systems of the lorchel family <em>Discinaceae</em> (<em>Pezizales</em>, <em>Ascomycota</em>).</span> <em>Molecular Phylogenetics and Evolution </em>25:108286. <a href="https://doi.org/10.1016/j.ympev.2025.108286">DOI</a> <a href="/static/documents/dirks_et_al_2025_phylogenomic_insights.pdf">PDF</a> </p>
+      <p class="paragraph"> 14. Miller AN, <strong>Dirks AC,</strong> Van Vooren N, Methven AS. 2025. <span class="publication-title">Studies in <em>Gyromitra</em> III: the <em>Gyromitra brunnea</em> lineage including <em>G. japonica </em>sp. nov.</span> <em>Mycological Progress</em> 24:9. <a href="https://doi.org/10.1007/s11557-024-02026-3">DOI</a> <a href="/static/documents/miller_et_al_2025_studies_in_gyromitra_iii_the_gyromitra_brunnea_li.pdf">PDF</a> </p>
+    </div>
+    <div class="publication-year-section">
+      <h4 class="publication-year">2024</h4>
+      <p class="paragraph"> 13. Ghobad-Nejhad M, Langer E, <strong>Dirks AC</strong>, Dai YC. 2024. <span class="publication-title"><em>Steccherinum fragrans</em> Ghobad-Nejhad &amp; Langer, <em>sp. nov. </em></span>in Crous <em>et al</em>. 2024. <span class="publication-title">Fungal Planet description sheets: 1697–1780.</span> <em>Fungal Systematics and Evolution</em> 14:325–577. PDF unavailable </p>
+      <p class="paragraph"> 12. Vohra V, <strong>Dirks AC</strong>, Bonito G, James TY, Carroll DK. 2024. <span class="publication-title">A 19-year longitudinal assessment of gyromitrin-containing (<em>Gyromitra</em> spp.) mushroom poisonings in Michigan</span>. <em>Toxicon</em> 247:107825. <a href="https://doi.org/10.1016/j.toxicon.2024.107825">DOI</a> <a href="/static/documents/vohra_et_al_2024_a_19_year_longitudinal_assessment_of_gyromitrin_co.pdf">PDF</a> </p>
+      <p class="paragraph"> 11. Lagrange E, Loriot M-A, Chaudhary NK, Schultz P, <strong>Dirks AC</strong>, Guissart C, James TY, Vernoux JP, Camu W, Tripathi A, Spencer PS. 2024. <span class="publication-title">Corrected speciation and gyromitrin content of false morels linked to ALS patients with mostly slow-acetylator phenotypes.</span> <em>eNeurologicalSci</em> 35:100502. <a href="/static/documents/lagrange_et_al_2024_corrected_speciation_and_gyromitrin_content_of_fal.pdf">PDF</a> </p>
+      <p class="paragraph"> 10. <strong>Dirks AC</strong>, Beug MW, Methven AS, Miller AN, James TY. 2024. <span class="publication-title"><em>Gyromitra persicula sp. nov.</em> (<em>Discinaceae</em>, <em>Pezizales</em>), a novel discoid <em>Gyromitra</em> from Northwestern North America.</span> <em>Phytotaxa</em> 644:49–55. <a href="/static/documents/dirks_et_al_2024_gyromitra_persicula_sp_nov.pdf">PDF</a> </p>
+    </div>
+    <div class="publication-year-section">
+      <h4 class="publication-year">2023</h4>
+      <p class="paragraph"> 9. Seto K, Simmons DR, Quandt CA, Frenken T, <strong>Dirks AC</strong>, Clemons RA, McKindles KM, McKay RML, James TY. 2023. <span class="publication-title">A combined microscopy and single-cell sequencing approach reveals the ecology, morphology, and phylogeny of uncultured lineages of zoosporic fungi.</span> <em>mBio</em> e01313-23. <a href="https://doi.org/10.1128/mbio.01313-23">DOI</a> <a href="/static/documents/seto_et_al_2023_a_combined_microscopy_and_single_cell_sequencing_approach_reveals_the_ecology_morphology_and_phylogeny_of_uncultured.pdf">PDF</a> </p>
+      <p class="paragraph"> 8. <strong>Dirks AC. </strong>2023. <em class="publication-title">Phaeotremella dejopia </em><span class="publication-title">sp. nov.</span> In Lebeuf <em>et al</em>. 2023. <span class="publication-title">Fungal Systematics and Evolution: FUSE 9.</span> <em>Sydowia</em> 75:313–377. <a href="https://doi.org/10.12905/0380.sydowia75-2023-313" target="_blank">DOI</a> <a href="/static/documents/lebeuf_et_al_2023_fungal_systematics_and_evolution_fuse_9.pdf">PDF</a> </p>
+      <p class="paragraph"> 7. <strong>Dirks AC</strong>, Mohamed OG, Schultz PJ, Miller AN, Tripathi A, James TY. 2023. <span class="publication-title">Not all bad: gyromitrin has a limited distribution in the false morels as determined by a new ultra high-performance liquid chromatography method.</span> <em>Mycologia</em> 115(1):1–15. <a href="https://www.tandfonline.com/doi/full/10.1080/00275514.2022.2146473">DOI</a> <a href="/static/documents/dirks_et_al_2022_not_all_bad.pdf">PDF</a> </p>
+    </div>
+    <div class="publication-year-section">
+      <h4 class="publication-year">2022</h4>
+      <p class="paragraph"> 6. Diederich P, Sulistyo BP, Haelewaters D,<strong> Dirks </strong><strong>AC</strong>, Lawrey JD. 2022. <span class="publication-title">Class <em>Agaricomycetes</em>, order <em>Atheliales</em>.</span> In Diederich P, Millanes AM, Wedin M, Lawrey JD (Eds.), <em>Flora of Lichenicolous Fungi, Volume 1: </em><em>Basidiomycota</em> (pp. 41–46). <a href="https://www.mnhn.lu/science/flora-of-lichenicolous-fungi/?lang=en">PDF</a> </p>
+      <p class="paragraph"> 5. Miller AN, <strong>Dirks AC,</strong> Filippova N, Popov E, Methven AS. 2022. <span class="publication-title">Studies in <em>Gyromitra</em> II: cryptic speciation in the <em>Gyromitra gigas</em> species complex; rediscovery of <em>G. ussuriensis</em> and <em>G. americanigigas</em> sp. nov.</span> <em>Mycological Progress</em> 21(9):1–13. <a href="https://doi.org/10.1007/s11557-022-01832-x">DOI</a> <a href="/static/documents/miller_et_al_2022_studies_in_gyromitra_ii.pdf">PDF</a> </p>
+    </div>
+    <div class="publication-year-section">
+      <h4 class="publication-year">2020</h4>
+      <p class="paragraph"> 4. <strong>Dirks AC</strong>, Jackson RD. 2020. <span class="publication-title">Community structure of arbuscular mycorrhizal fungi in soils of switchgrass harvested for bioenergy</span>. <em>Applied and Environmental Microbiology</em> 86:e00880-20. <a href="https://doi.org/10.1128/AEM.00880-20" target="_blank">DOI</a> <a href="/static/documents/dirks_jackson_2020_community_structure_of_arbuscular_mycorrhizal_fungi_in_soils_of_switchgrass_harvested_for_bioenergy_applied_and_envi.pdf">PDF</a> </p>
+      <p class="paragraph"> 3. <strong>Dirks AC</strong>, Russell SD. 2020. <span class="publication-title">DNA barcoding of macrofungi from the 2018 Smith Foray: new fungal records for Wisconsin and the United States of America.</span> <em>The Great Lakes Botanist</em> 59(3–4):191–201. <a href="/static/documents/dirks_russell_2020_dna_barcoding_of_macrofungi_from_the_2018_smith_foray_new_fungal_records_for_wisconsin_and_the_united_states_of_amer.pdf">PDF</a> </p>
+    </div>
+    <div class="publication-year-section">
+      <h4 class="publication-year">2019</h4>
+      <p class="paragraph"> 2. <strong>Dirks AC, </strong>Haelewaters D. 2019.<span class="publication-title"> Phylogeny of <em>Sphaerosporium lignatile</em>. </span>In Song <em>et al</em>. 2019. <span class="publication-title">Fungal Systematics and Evolution: FUSE 5.</span> <em>Sydowia</em> Dec:141–245. <a href="https://doi.org/10.12905/0380.sydowia71-2019-0141" target="_blank">DOI</a> <a href="/static/documents/song_et_al_2019_fungal_systematics_and_evolution_fuse_5.pdf">PDF</a> </p>
+    </div>
+    <div class="publication-year-section">
+      <h4 class="publication-year">2018</h4>
+      <p class="paragraph"> 1. Haelewaters D, <strong>Dirks AC</strong>, Kappler LA, Mitchell JK, Quijada L, Vandegrift R, Buyck B, Pfister DH. 2018. <span class="publication-title">A preliminary checklist of fungi at the Boston Harbor Islands.</span> <em>Northeastern Naturalist</em> 25(Special Issue 9):45. <a href="/static/documents/haelewaters_et_al_2018_a_preliminary_checklist_of_fungi_at_the_boston_harbor_islands_northeastern_naturalist.pdf">PDF</a> </p>
+    </div>
+  </div>
+</section>
+
+<section class="publication-section">
+  <div class="container">
+    <h2>
+      Popular Literature
+    </h2>
+    <p class="paragraph"> <strong>Dirks AC</strong>. 2026. <span class="publication-title">The magnificent matsutake, <em>Tricholoma magnivelare</em>.</span> FUNGI 19(4):6–9. </p>
+    <p class="paragraph"> <strong>Dirks AC</strong>. 2025. <span class="publication-title">The famous "fuling" (<em>Wolifporia hoelen</em>) of Traditional Chinese Medicine.</span> FUNGI 18(5), 30–33. </p>
+    <p class="paragraph"> <strong>Dirks AC</strong>. 2025. <span class="publication-title">Introducing the 1001 mushrooms project. </span><em>The Mycophile Quarterly</em>, July August September. <a href="/static/documents/dirks_2025_introducing_the_1001_mushrooms_project.pdf">PDF</a> </p>
+    <p class="paragraph"> <strong>Dirks AC. </strong>2018. <span class="publication-title">Lincoff's nightmare: the spread of the golden oyster (<em>Pleurotus citrinopileatus</em>).</span> <em>Wisconsin Mycological Society Newsletter</em> 35(3), 9-10. <a href="/static/documents/dirks_2018_lincoffs_nightmare_the_spread_of_the_golden_oyster_wisconsin_mycological_society_newsletter.pdf">PDF</a> </p>
+  </div>
+</section>
+
+<section class="publication-section">
+  <div class="container">
+    <h2>
+      Published Photography
+    </h2>
+    <p class="paragraph"> <em>Tuber</em> sp. (FLAS-F-68654), page R1211 in Uehling J, Gohar D, Johnson H. 2026. <span class="publication-title">Fungal–bacterial interactions.</span> <em>Current Biology</em> 36:R1209–R1213.  <a href="https://10.1016/j.cub.2026.09.047" target="_blank">DOI</a> <a href="/static/documents/uehling_et_al_2026_fungal_bacterial_interactions.pdf">PDF</a> </p>
+    <p class="paragraph"> <em>Glomus</em> sp., page 12 in Hibbett D. 2026. <span class="publication-title"><em>The Complete Fungi: Evolution, Diversity and Ecology</em></span>. 368 p. </p>
+  </div>
+</section>
+
+{% endblock %}

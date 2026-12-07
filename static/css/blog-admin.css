@@ -1,0 +1,66 @@
+.blog-editor {
+  max-width: 760px;
+}
+
+.blog-editor-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-bottom: 6px;
+}
+
+.blog-editor-toolbar button {
+  padding: 5px 8px;
+  background: var(--button-bg);
+  color: var(--button-fg);
+  border: 0;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.blog-editor-content {
+  min-height: 100px;
+  padding: 10px;
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  background: var(--body-bg);
+  color: var(--body-fg);
+  overflow-wrap: anywhere;
+}
+
+.form-row.field-formatted_title .blog-editor-content,
+.form-row.field-caption .blog-editor-content {
+  min-height: 40px;
+}
+
+.field-content .flex-container {
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.field-content .flex-container > label {
+  width: auto;
+}
+
+.field-content textarea.blog-post-editor {
+  box-sizing: border-box;
+  width: 100%;
+}
+
+.field-content .tox-tinymce {
+  min-width: 0;
+}
+
+.blog-image-order {
+  clear: both;
+  padding-top: 12px;
+}
+
+.blog-image-order li {
+  margin: 6px 0;
+}
+
+.blog-image-order button,
+.field-section button {
+  margin-left: 8px;
+}

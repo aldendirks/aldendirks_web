@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+{% load static %}
+{% block content %}
+<div class="banner-wrap">
+  <div class="banner banner-header">
+    <img class="banner-image banner-image-blog" src="{% static 'images/banner_1001-mushrooms.jpg' %}" alt="">
+  </div>
+</div>
+<div class="container blog-container">
+  <h1 class="visually-hidden">1001 Mushrooms</h1>
+  <div class="blog-layout">
+    <div>{% block blog_content %}{% endblock %}</div>
+    <aside class="blog-sidebar">
+      <h2>Permalinks</h2>
+      <ul>
+        {% if introduction %}<li><a href="{{ introduction.get_absolute_url }}">Project Introduction</a></li>{% endif %}
+        <li><a href="{% url 'blog_species' %}">Species List</a></li>
+      </ul>
+      <h2>Categories</h2>
+      <ul>
+        <li><a href="{% url 'blog' %}">All</a></li>
+        {% for category in categories %}
+          <li><a href="{% url 'blog_category' category.slug %}">{{ category.name }}</a></li>
+        {% endfor %}
+      </ul>
+      {% block blog_sidebar_bottom %}{% endblock %}
+    </aside>
+  </div>
+</div>
+<dialog class="blog-image-dialog" aria-label="Image viewer">
+  <button type="button" class="blog-image-dialog-close" aria-label="Close image viewer">&times;</button>
+  <div class="blog-image-dialog-content">
+    <button type="button" class="blog-image-dialog-previous" aria-label="Previous image">&#8249;</button>
+    <img alt="">
+    <button type="button" class="blog-image-dialog-next" aria-label="Next image">&#8250;</button>
+  </div>
+  <p class="blog-image-dialog-caption"></p>
+  <p class="blog-image-dialog-count" aria-live="polite"></p>
+</dialog>
+<script defer src="{% static 'js/blog-gallery.js' %}?v=4"></script>
+{% endblock %}

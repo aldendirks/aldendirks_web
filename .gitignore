@@ -1,0 +1,16 @@
+# Python stuff
+__pycache__/
+.venv/
+.env
+#   [cod] is c or o or d: .pyc = compiled, .pyo = optimized, .pyd = DLL
+*.py[cod]
+
+# Database
+db.sqlite3
+db.sqlite3-*
+
+# Directories
+#   Only exclude admin directory at the root of the project
+/admin/
+static_collected/
+media/
